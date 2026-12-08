@@ -12,7 +12,7 @@ const CORE_ASSETS = [
   "./data/batik_metadata.json",
   "./models/batiklens_web_uint8.tflite",
   "./icons/icon2508192.png",
-  "./icons/icon2508192.png"
+  "./icons/icon2508512.png"
 ];
 
 self.addEventListener("install", (event) => {
